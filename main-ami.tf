@@ -55,27 +55,19 @@ output "red_hat_enterprise_linux_10_ami_id" {
 output "red_hat_enterprise_linux_8_ami_id" {
   value = data.aws_ami.redhat-linux-8.id
 }
-/*
-output "suse_linux_12_sp3_ami_id" {
-  value = data.aws_ami.suse-linux-12-sp3.id
+
+output "suse_linux_16_ami_id" {
+  value = data.aws_ami.suse-linux-16.id
 }
 
-output "suse_linux_12_sp4_ami_id" {
-  value = data.aws_ami.suse-linux-12-sp4.id
+output "suse_linux_15_sp7_ami_id" {
+  value = data.aws_ami.suse-linux-15-sp7.id
 }
 
 output "suse_linux_12_sp5_ami_id" {
   value = data.aws_ami.suse-linux-12-sp5.id
 }
 
-output "suse_linux_15_ami_id" {
-  value = data.aws_ami.suse-linux-15.id
-}
-
-output "suse_linux_15_sp1_ami_id" {
-  value = data.aws_ami.suse-linux-15-sp1.id
-}
-*/
 output "ubuntu_2204_ami_id" {
   value = data.aws_ami.ubuntu-linux-2204.id
 }
